@@ -13,6 +13,7 @@ import { Resources, SopGenerator, ThcCalculator, Troubleshooter, VpdCalculator }
 import { Home } from './pages/public/Home';
 import { Accessibility, CancellationPolicy, NotFound, PaymentPolicy, Privacy, RefundPolicy, Terms } from './pages/public/Legal';
 import { Login, ResetPassword } from './pages/public/Login';
+import { OsintKit } from './pages/public/OsintKit';
 import { Pricing } from './pages/public/Pricing';
 import { AreaPage, Services } from './pages/public/Services';
 import { Team, TeamProfile } from './pages/public/Team';
@@ -58,6 +59,7 @@ export function App() {
         <Route path="policies/payment" element={<PaymentPolicy />} />
         <Route path="policies/cancellation" element={<CancellationPolicy />} />
         <Route path="policies/refunds" element={<RefundPolicy />} />
+        <Route path="osint-field-kit" element={<OsintKit />} />
         <Route path="pricing" element={<Pricing />} />
         <Route path="team" element={<Team />} />
         <Route path="team/:slug" element={<TeamProfile />} />

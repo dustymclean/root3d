@@ -27,6 +27,7 @@ const links: NavItem[] = [
     children: [
       { to: '/services', label: 'All services', note: 'Practice areas and fixed-fee projects' },
       ...areas.map((a) => ({ to: `/services/${a.slug}`, label: a.title })),
+      { to: '/osint-field-kit', label: 'OSINT Field Kit', note: 'Security keys, encrypted drives, isolation gear' },
     ],
   },
   { to: '/pricing', label: 'Pricing' },
@@ -159,6 +160,7 @@ function Footer() {
           </div>
           {col('Services', [
             ...areas.map((a) => ({ to: `/services/${a.slug}`, label: a.title })),
+            { to: '/osint-field-kit', label: 'OSINT Field Kit' },
             { to: '/pricing', label: 'Pricing' },
           ])}
           {col('Company', [
