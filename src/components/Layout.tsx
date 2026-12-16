@@ -27,6 +27,7 @@ const links: NavItem[] = [
     children: [
       { to: '/services', label: 'All services', note: 'Practice areas and fixed-fee projects' },
       ...areas.map((a) => ({ to: `/services/${a.slug}`, label: a.title })),
+      { to: '/rural-iot', label: 'Rural IoT Network Tools', note: 'Mesh radios, antennas and solar power' },
     ],
   },
   { to: '/pricing', label: 'Pricing' },
@@ -159,6 +160,7 @@ function Footer() {
           </div>
           {col('Services', [
             ...areas.map((a) => ({ to: `/services/${a.slug}`, label: a.title })),
+            { to: '/rural-iot', label: 'Rural IoT Network Tools' },
             { to: '/pricing', label: 'Pricing' },
           ])}
           {col('Company', [

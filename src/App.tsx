@@ -14,6 +14,7 @@ import { Home } from './pages/public/Home';
 import { Accessibility, CancellationPolicy, NotFound, PaymentPolicy, Privacy, RefundPolicy, Terms } from './pages/public/Legal';
 import { Login, ResetPassword } from './pages/public/Login';
 import { Pricing } from './pages/public/Pricing';
+import { RuralIot } from './pages/public/RuralIot';
 import { AreaPage, Services } from './pages/public/Services';
 import { Team, TeamProfile } from './pages/public/Team';
 import { AppointmentDetail, Appointments } from './pages/portal/Appointments';
@@ -59,6 +60,7 @@ export function App() {
         <Route path="policies/cancellation" element={<CancellationPolicy />} />
         <Route path="policies/refunds" element={<RefundPolicy />} />
         <Route path="pricing" element={<Pricing />} />
+        <Route path="rural-iot" element={<RuralIot />} />
         <Route path="team" element={<Team />} />
         <Route path="team/:slug" element={<TeamProfile />} />
         <Route path="brand" element={<Brand />} />
